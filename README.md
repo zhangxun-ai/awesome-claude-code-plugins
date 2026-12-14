@@ -300,6 +300,7 @@ Install or disable them dynamically with the `/plugin` command — enabling you 
 - [update-branch-name](./plugins/update-branch-name)
 
 ### Marketing Growth
+- [hongyan-mcp](https://github.com/zhangxun-ai/hongyan-mcp) - Local stdio MCP server for Xiaohongshu (RedNote) & Douyin content research via your real desktop browser session (11 tools: search sampling, comment/transcript enrichment, author analysis, local library read; no cookie export). Docs: [extensions.zhangxun.org/hongyan](https://extensions.zhangxun.org/hongyan/ai-agent-mcp/)
 - [app-store-optimizer](./plugins/app-store-optimizer)
 - [claude-rank](https://github.com/Houseofmvps/claude-rank) - SEO/GEO/AEO audit with 170+ rules, auto-fix for robots.txt/sitemap.xml/llms.txt/JSON-LD
 - [content-creator](./plugins/content-creator)
